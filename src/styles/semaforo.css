@@ -1,0 +1,65 @@
+/* Caja del semaforo */
+
+.semaforo {
+    width: 140px;
+    background: #000;
+    min-height: 380px;
+    padding: 35px 20px;
+    border-radius: 20px;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow:  0 0 20px rgba(0,0,0,0.5); /* sombra para realismo */
+    margin-bottom: 20px;
+    gap: 40px;
+}
+
+/* Todas las luces */
+.luz {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    opacity: 0.3;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Colores */
+.red {
+    background: red;
+}
+
+.yellow {
+    background: yellow;
+}
+
+.green {
+    background: green;
+}
+
+.purple {
+    background: purple;
+}
+
+/* Luz activa con brillo */
+.activa {
+    opacity: 1;
+    box-shadow: 0 0 60px 30px currentColor, 0 0 20px 10px currentColor;
+    filter: brightness(1.5) saturate(1.3);
+}
+
+/* Botones */
+.boton {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: white;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100px;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px auto 20px ;
+    display: block;
+}
